@@ -1,0 +1,502 @@
+[
+  {
+    "id": 1151,
+    "level": 151,
+    "difficulty": 2,
+    "emojis": "🍎 🪞 👸",
+    "answer": "PUTRI SALJU",
+    "category": "FILM",
+    "hint": "Dongeng klasik tentang gadis berhati lembut yang tertidur akibat buah beracun dan cermin ajaib.",
+    "funFact": "Animasi layar lebar pertama Disney ini dirilis tahun 1937 dan membutuhkan lebih dari 750 seniman selama tiga tahun pengerjaan."
+  },
+  {
+    "id": 1152,
+    "level": 152,
+    "difficulty": 2,
+    "emojis": "👟 🕛 🎃",
+    "answer": "CINDERELLA",
+    "category": "FILM",
+    "hint": "Gadis baik hati yang harus pulang sebelum tengah malam sambil meninggalkan alas kaki kaca.",
+    "funFact": "Versi paling tua kisah sepatu hilang ini ternyata berasal dari Tiongkok abad ke-9 bernama Ye Xian dengan sandal emas."
+  },
+  {
+    "id": 1153,
+    "level": 153,
+    "difficulty": 2,
+    "emojis": "🐘 👂 🎪",
+    "answer": "DUMBO",
+    "category": "FILM",
+    "hint": "Bayi hewan bertelinga lebar yang justru bisa terbang tinggi di panggung pertunjukan.",
+    "funFact": "Film animasi klasik tahun 1941 ini hanya berdurasi 64 menit, menjadikannya salah satu karya layar lebar Disney terpendek."
+  },
+  {
+    "id": 1154,
+    "level": 154,
+    "difficulty": 2,
+    "emojis": "🦈 🏊 🎶",
+    "answer": "JAWS",
+    "category": "FILM",
+    "hint": "Film menegangkan legendaris tentang teror predator laut raksasa di pantai wisata.",
+    "funFact": "Musik tema dua nada ikonik garapan John Williams awalnya dikira candaan oleh sutradara Steven Spielberg sebelum terbukti menakutkan."
+  },
+  {
+    "id": 1155,
+    "level": 155,
+    "difficulty": 2,
+    "emojis": "💍 🌋 🧙",
+    "answer": "HOBBIT",
+    "category": "FILM",
+    "hint": "Makhluk mungil berkaki berbulu yang menempuh perjalanan jauh demi menghancurkan cincin pusaka.",
+    "funFact": "Bahasa rekaan kaum peri dalam semesta fiksi karya J.R.R. Tolkien memiliki tata bahasa lengkap yang masih dipelajari penggemar hingga kini."
+  },
+  {
+    "id": 1156,
+    "level": 156,
+    "difficulty": 2,
+    "emojis": "🔥 🧱 💻",
+    "answer": "FIREWALL",
+    "category": "TEKNOLOGI",
+    "hint": "Sistem pengaman jaringan digital yang menyaring lalu lintas data berbahaya dari internet.",
+    "funFact": "Istilah keamanan siber ini diambil dari dinding bata tahan api di bangunan fisik yang mencegah kobaran merambat antar ruangan."
+  },
+  {
+    "id": 1157,
+    "level": 157,
+    "difficulty": 2,
+    "emojis": "☁️ 💾 📱",
+    "answer": "CLOUD",
+    "category": "TEKNOLOGI",
+    "hint": "Teknologi penyimpanan data di server jarak jauh sehingga berkas bisa diakses dari mana saja.",
+    "funFact": "Meski namanya terkesan melayang di langit, seluruh data sebenarnya tersimpan di jutaan rak server raksasa yang didinginkan di darat."
+  },
+  {
+    "id": 1158,
+    "level": 158,
+    "difficulty": 2,
+    "emojis": "🔒 🔑 💻",
+    "answer": "SANDI",
+    "category": "TEKNOLOGI",
+    "hint": "Kombinasi rahasia huruf dan angka untuk melindungi akun pribadi dari penyusup.",
+    "funFact": "Kata paling sering dipakai di seluruh dunia sayangnya masih urutan angka sederhana seperti 123456 yang bisa dibobol dalam hitungan detik."
+  },
+  {
+    "id": 1159,
+    "level": 159,
+    "difficulty": 2,
+    "emojis": "🍜 🥚 🇮🇩",
+    "answer": "MIE INSTAN",
+    "category": "KULINER",
+    "hint": "Sajian cepat saji favorit anak kos yang matang hanya dalam tiga menit rebusan.",
+    "funFact": "Makanan praktis ini ditemukan oleh Momofuku Ando di Jepang pada 1958 dan awalnya justru dijual sebagai produk mewah yang mahal."
+  },
+  {
+    "id": 1160,
+    "level": 160,
+    "difficulty": 2,
+    "emojis": "🍢 🔥 🥜",
+    "answer": "SATE AYAM",
+    "category": "KULINER",
+    "hint": "Potongan daging tusuk yang dibakar di atas arang lalu disiram saus gurih manis.",
+    "funFact": "Hidangan tusuk bakar khas Nusantara ini telah dikenal sejak abad ke-19 di Jawa setelah pedagang kreatif mengadaptasi teknik panggang Timur Tengah."
+  },
+  {
+    "id": 1161,
+    "level": 161,
+    "difficulty": 2,
+    "emojis": "🧋 🖤 🥤",
+    "answer": "BOBA",
+    "category": "MINUMAN",
+    "hint": "Minuman teh susu kekinian dengan bola kenyal berbahan tepung tapioka di dasar gelas.",
+    "funFact": "Minuman populer ini pertama kali diciptakan di kedai teh Taiwan pada dekade 1980-an sebelum mendunia ke berbagai negara."
+  },
+  {
+    "id": 1162,
+    "level": 162,
+    "difficulty": 2,
+    "emojis": "☕ 🦁 🇮🇩",
+    "answer": "KOPI LUWAK",
+    "category": "KULINER",
+    "hint": "Seduhan biji berkafein khas Nusantara yang diproses secara alami lewat pencernaan musang.",
+    "funFact": "Enzim alami di saluran cerna hewan malam tersebut memecah protein pahit pada biji sehingga menghasilkan aroma halus yang sangat dicari kolektor."
+  },
+  {
+    "id": 1163,
+    "level": 163,
+    "difficulty": 2,
+    "emojis": "🎭 🪵 🇮🇩",
+    "answer": "WAYANG",
+    "category": "TRADISI",
+    "hint": "Pertunjukan kisah epik Nusantara menggunakan boneka kulit atau kayu yang dimainkan dalang.",
+    "funFact": "Seni pertunjukan tradisional ini diakui UNESCO sejak 2003 dan pertunjukan semalam suntuknya bisa berlangsung hingga delapan jam penuh."
+  },
+  {
+    "id": 1164,
+    "level": 164,
+    "difficulty": 2,
+    "emojis": "🎋 🎶 🇮🇩",
+    "answer": "ANGKLUNG",
+    "category": "MUSIK",
+    "hint": "Alat musik tradisional berbahan bambu asal Jawa Barat yang berbunyi saat digoyangkan.",
+    "funFact": "Setiap buah instrumen ini hanya menghasilkan satu nada, sehingga butuh kerja sama banyak pemain untuk memainkan satu lagu utuh."
+  },
+  {
+    "id": 1165,
+    "level": 165,
+    "difficulty": 2,
+    "emojis": "🏸 🥇 🇮🇩",
+    "answer": "BULU TANGKIS",
+    "category": "OLAHRAGA",
+    "hint": "Olahraga raket kebanggaan Indonesia yang menggunakan kok ringan melesat cepat di atas net.",
+    "funFact": "Kecepatan pukulan smes profesional di cabang ini pernah tercatat menembus lebih dari 500 kilometer per jam, melampaui laju mobil balap Formula 1."
+  },
+  {
+    "id": 1166,
+    "level": 166,
+    "difficulty": 2,
+    "emojis": "♟️ 👑 🧠",
+    "answer": "CATUR",
+    "category": "PERMAINAN",
+    "hint": "Permainan papan strategi 64 kotak yang bertujuan mengepung raja lawan hingga tak berkutik.",
+    "funFact": "Jumlah kemungkinan variasi langkah dalam permainan papan ini diyakini lebih banyak dibandingkan jumlah atom di alam semesta teramati."
+  },
+  {
+    "id": 1167,
+    "level": 167,
+    "difficulty": 2,
+    "emojis": "🧊 🌊 🐧",
+    "answer": "ANTARTIKA",
+    "category": "GEOGRAFI",
+    "hint": "Benua paling dingin dan berangin di ujung selatan Bumi yang hampir seluruhnya tertutup es.",
+    "funFact": "Meski dipenuhi lapisan es tebal, benua ini secara teknis tergolong gurun terbesar di dunia karena curah hujannya sangat rendah."
+  },
+  {
+    "id": 1168,
+    "level": 168,
+    "difficulty": 2,
+    "emojis": "🌵 ☀️ 🏜️",
+    "answer": "SAHARA",
+    "category": "GEOGRAFI",
+    "hint": "Padang pasir terpanas dan terluas di Afrika yang luasnya menyaingi seluruh Amerika Serikat.",
+    "funFact": "Ribuan tahun lalu kawasan gersang ini ternyata merupakan padang hijau subur lengkap dengan danau purba dan kawanan kuda nil."
+  },
+  {
+    "id": 1169,
+    "level": 169,
+    "difficulty": 2,
+    "emojis": "🏛️ 🍕 🇮🇹",
+    "answer": "ITALIA",
+    "category": "NEGARA",
+    "hint": "Negeri berbentuk sepatu bot di Eropa yang terkenal dengan pasta, opera, dan peninggalan Romawi.",
+    "funFact": "Negara Mediterania ini menyimpan jumlah situs Warisan Dunia UNESCO terbanyak di seluruh planet, mencapai lebih dari lima puluh lokasi."
+  },
+  {
+    "id": 1170,
+    "level": 170,
+    "difficulty": 2,
+    "emojis": "🦘 🏄 🇦🇺",
+    "answer": "AUSTRALIA",
+    "category": "NEGARA",
+    "hint": "Negeri kanguru sekaligus benua terkecil di belahan selatan yang dikelilingi samudra luas.",
+    "funFact": "Lebih dari delapan puluh persen flora dan fauna di benua pulau ini bersifat endemik sehingga tidak ditemukan di tempat lain di Bumi."
+  },
+  {
+    "id": 1171,
+    "level": 171,
+    "difficulty": 2,
+    "emojis": "🛋️ 🥔 📺",
+    "answer": "MAGER",
+    "category": "ISTILAH",
+    "hint": "Bahasa gaul populer untuk rasa malas bergerak dan cuma ingin rebahan seharian.",
+    "funFact": "Akronim dari malas gerak ini begitu sering dipakai warganet Indonesia hingga resmi masuk dalam Kamus Besar Bahasa Indonesia."
+  },
+  {
+    "id": 1172,
+    "level": 172,
+    "difficulty": 2,
+    "emojis": "👻 💬 ❌",
+    "answer": "GHOSTING",
+    "category": "ISTILAH",
+    "hint": "Sikap memutus komunikasi secara mendadak tanpa penjelasan seolah menghilang bagai arwah.",
+    "funFact": "Psikolog menyebut perlakuan menghilang mendadak memicu respons nyeri sosial di area otak yang sama dengan rasa sakit fisik."
+  },
+  {
+    "id": 1173,
+    "level": 173,
+    "difficulty": 2,
+    "emojis": "📱 😨 📉",
+    "answer": "FOMO",
+    "category": "ISTILAH",
+    "hint": "Rasa cemas takut ketinggalan tren atau momen seru yang sedang ramai dibicarakan orang lain.",
+    "funFact": "Istilah psikologi modern ini pertama kali diperkenalkan oleh peneliti strategi bisnis Patrick McGinnis pada tahun 2004."
+  },
+  {
+    "id": 1174,
+    "level": 174,
+    "difficulty": 2,
+    "emojis": "🔋 🥵 💼",
+    "answer": "BURNOUT",
+    "category": "KESEHATAN",
+    "hint": "Kelelahan fisik dan mental ekstrem akibat tekanan pekerjaan terus-menerus tanpa jeda.",
+    "funFact": "Organisasi Kesehatan Dunia secara resmi mengklasifikasikan kondisi kelelahan kerja kronis ini sebagai fenomena okupasional sejak 2019."
+  },
+  {
+    "id": 1175,
+    "level": 175,
+    "difficulty": 2,
+    "emojis": "💔 🧊 🚶",
+    "answer": "MOVE ON",
+    "category": "ISTILAH",
+    "hint": "Keputusan bangkit melangkah maju dan melepaskan kenangan masa lalu yang menyakitkan.",
+    "funFact": "Riset neurosains menunjukkan rutinitas baru dan olahraga teratur membantu otak membentuk jalur saraf baru untuk mempercepat pemulihan emosi."
+  },
+  {
+    "id": 1176,
+    "level": 176,
+    "difficulty": 3,
+    "emojis": "👤 🪨 🙅",
+    "answer": "KEPALA BATU",
+    "category": "ISTILAH",
+    "hint": "Kiasan bagi sifat seseorang yang sangat keras pendirian dan enggan menerima nasihat.",
+    "funFact": "Dalam psikologi perilaku, sikap mempertahankan pendapat meski bukti berkata sebaliknya berkaitan erat dengan bias konfirmasi."
+  },
+  {
+    "id": 1177,
+    "level": 177,
+    "difficulty": 3,
+    "emojis": "🍎 ❤️ 👶",
+    "answer": "BUAH HATI",
+    "category": "ISTILAH",
+    "hint": "Ungkapan kasih sayang yang digunakan orang tua untuk menyebut anak tercinta.",
+    "funFact": "Bahasa Indonesia kaya akan ungkapan memakai kata organ tubuh dalam yang melambangkan pusat perasaan, bukan sekadar fungsi biologis."
+  },
+  {
+    "id": 1178,
+    "level": 178,
+    "difficulty": 3,
+    "emojis": "👅 🍯 🐍",
+    "answer": "MULUT MANIS",
+    "category": "ISTILAH",
+    "hint": "Sifat pandai merayu dengan tutur kata lembut padahal sering menyimpan maksud tersembunyi.",
+    "funFact": "Strategi rayuan kata-kata halus sudah dibahas sejak zaman retorika Yunani kuno sebagai cara memengaruhi emosi pendengar."
+  },
+  {
+    "id": 1179,
+    "level": 179,
+    "difficulty": 3,
+    "emojis": "🧠 ❓ 🌫️",
+    "answer": "AMNESIA",
+    "category": "KESEHATAN",
+    "hint": "Kondisi medis ketika seseorang kehilangan sebagian atau seluruh memori masa lalunya.",
+    "funFact": "Meski sering digambarkan di sinetron sembuh lewat benturan kedua, secara medis pemulihan memori jauh lebih kompleks dan bertahap."
+  },
+  {
+    "id": 1180,
+    "level": 180,
+    "difficulty": 3,
+    "emojis": "🔄 ⚖️ 💫",
+    "answer": "KARMA",
+    "category": "ISTILAH",
+    "hint": "Hukum sebab akibat di mana setiap perbuatan baik maupun buruk akan kembali kepada pelakunya.",
+    "funFact": "Istilah filosofis ini berasal dari bahasa Sanskerta yang secara harfiah berarti tindakan atau perbuatan beserta konsekuensinya."
+  },
+  {
+    "id": 1181,
+    "level": 181,
+    "difficulty": 3,
+    "emojis": "🌱 ☀️ 💨",
+    "answer": "OKSIGEN",
+    "category": "SAINS",
+    "hint": "Gas vital tak berwarna yang dilepaskan tumbuhan hijau dan dibutuhkan makhluk hidup untuk bernapas.",
+    "funFact": "Lebih dari separuh pasokan gas pernapasan di Bumi ternyata bukan berasal dari hutan darat, melainkan dari fitoplankton mikroskopis di lautan."
+  },
+  {
+    "id": 1182,
+    "level": 182,
+    "difficulty": 3,
+    "emojis": "⚛️ 💥 ☀️",
+    "answer": "NUKLIR",
+    "category": "SAINS",
+    "hint": "Energi dahsyat yang dilepaskan dari pemecahan atau penggabungan inti atom.",
+    "funFact": "Matahari bersinar terang selama miliaran tahun berkat reaksi penggabungan inti hidrogen menjadi helium di pusatnya setiap detik."
+  },
+  {
+    "id": 1183,
+    "level": 183,
+    "difficulty": 3,
+    "emojis": "🧭 🧲 🌍",
+    "answer": "MAGNET",
+    "category": "SAINS",
+    "hint": "Benda beraura tarik-menarik dua kutub yang menjadi dasar kerja kompas penunjuk arah.",
+    "funFact": "Bumi sendiri bertindak layaknya batang raksasa berkutub utara-selatan berkat perputaran besi cair panas di inti luarnya."
+  },
+  {
+    "id": 1184,
+    "level": 184,
+    "difficulty": 3,
+    "emojis": "🦕 ☄️ 💥",
+    "answer": "KEPUNAHAN",
+    "category": "SAINS",
+    "hint": "Hilangnya seluruh spesies makhluk hidup dari muka Bumi seperti nasib dinosaurus purba.",
+    "funFact": "Tumbukan asteroid raksasa di Semenanjung Yucatan sekitar 66 juta tahun lalu menutup langit dengan debu hingga mengakhiri era reptil raksasa."
+  },
+  {
+    "id": 1185,
+    "level": 185,
+    "difficulty": 3,
+    "emojis": "🌋 🏛️ 🏺",
+    "answer": "POMPEII",
+    "category": "SEJARAH",
+    "hint": "Kota Romawi kuno yang terkubur utuh oleh abu vulkanik Gunung Vesuvius pada tahun 79 Masehi.",
+    "funFact": "Lapisan abu panas yang menimbun kota ini justru mengawetkan lukisan dinding, roti di oven, hingga jalan batu selama hampir dua milenium."
+  },
+  {
+    "id": 1186,
+    "level": 186,
+    "difficulty": 3,
+    "emojis": "⛵ 🧭 🌎",
+    "answer": "COLUMBUS",
+    "category": "SEJARAH",
+    "hint": "Penjelajah samudra abad ke-15 yang ekspedisinya membuka kontak besar Eropa dengan Benua Amerika.",
+    "funFact": "Pelaut asal Genoa ini sebenarnya wafat sambil tetap meyakini bahwa daratan yang ditemukannya adalah bagian pesisir timur Asia."
+  },
+  {
+    "id": 1187,
+    "level": 187,
+    "difficulty": 3,
+    "emojis": "⚔️ 🇮🇩 👑",
+    "answer": "MAJAPAHIT",
+    "category": "SEJARAH",
+    "hint": "Kerajaan maritim terbesar di Nusantara abad ke-14 yang mempersatukan kepulauan bersama Gajah Mada.",
+    "funFact": "Semboyan negara kita Bhinneka Tunggal Ika diambil dari kitab Sutasoma karya Mpu Tantular yang ditulis pada masa kejayaan kerajaan ini."
+  },
+  {
+    "id": 1188,
+    "level": 188,
+    "difficulty": 3,
+    "emojis": "🚢 🌊 🇮🇩",
+    "answer": "SRIWIJAYA",
+    "category": "SEJARAH",
+    "hint": "Kemaharajaan bahari kuno berpusat di Sumatera yang menguasai jalur perdagangan Selat Malaka.",
+    "funFact": "Selain berjaya di laut, kerajaan abad ke-7 ini juga terkenal sebagai pusat pembelajaran agama Buddha terkemuka yang dikunjungi biksu Tiongkok."
+  },
+  {
+    "id": 1189,
+    "level": 189,
+    "difficulty": 3,
+    "emojis": "🐍 👩 🪨",
+    "answer": "MEDUSA",
+    "category": "MITOLOGI",
+    "hint": "Sosok berambut ular dalam legenda Yunani kuno yang tatapan matanya mengubah siapa pun menjadi batu.",
+    "funFact": "Dalam kisah mitologi, pahlawan Perseus berhasil mengalahkannya tanpa menatap langsung dengan memanfaatkan pantulan perisai perunggu mengilap."
+  },
+  {
+    "id": 1190,
+    "level": 190,
+    "difficulty": 3,
+    "emojis": "⚡ 🏛️ 👑",
+    "answer": "ZEUS",
+    "category": "MITOLOGI",
+    "hint": "Penguasa tertinggi para dewa Gunung Olympus yang bersenjatakan halilintar dalam legenda Yunani.",
+    "funFact": "Pesta olahraga Olimpiade kuno pertama kali digelar di Yunani pada 776 SM sebagai festival suci untuk menghormati dewa langit ini."
+  },
+  {
+    "id": 1191,
+    "level": 191,
+    "difficulty": 3,
+    "emojis": "🔨 ⚡ 🌩️",
+    "answer": "THOR",
+    "category": "MITOLOGI",
+    "hint": "Dewa petir legendaris asal Nordik yang selalu membawa palu sakti bernama Mjolnir.",
+    "funFact": "Nama hari Kamis dalam bahasa Inggris, Thursday, ternyata diambil langsung dari penghormatan kuno terhadap sosok dewa berpalu ini."
+  },
+  {
+    "id": 1192,
+    "level": 192,
+    "difficulty": 3,
+    "emojis": "🦇 🩸 🧄",
+    "answer": "VAMPIR",
+    "category": "MITOLOGI",
+    "hint": "Makhluk malam penghisap darah dalam legenda Eropa yang takut cahaya surya dan bawang putih.",
+    "funFact": "Sosok paling terkenal dalam kisah ini, Drakula, terinspirasi oleh penguasa abad ke-15 dari Rumania bernama Vlad sang Penyula."
+  },
+  {
+    "id": 1193,
+    "level": 193,
+    "difficulty": 3,
+    "emojis": "🪙 ⛓️ 💻",
+    "answer": "BITCOIN",
+    "category": "TEKNOLOGI",
+    "hint": "Aset mata uang kripto terdesentralisasi pertama di dunia yang berjalan di atas jaringan blok data.",
+    "funFact": "Penciptanya menggunakan nama samaran Satoshi Nakamoto sejak 2008 dan hingga kini identitas aslinya tetap menjadi misteri terbesar dunia teknologi."
+  },
+  {
+    "id": 1194,
+    "level": 194,
+    "difficulty": 3,
+    "emojis": "🧮 📊 💻",
+    "answer": "ALGORITMA",
+    "category": "TEKNOLOGI",
+    "hint": "Serangkaian aturan langkah logis yang dipakai komputer untuk memecahkan masalah atau memilih rekomendasi.",
+    "funFact": "Nama konsep penting ilmu komputer ini berasal dari nama ilmuwan matematika Persia abad ke-9, Muhammad ibn Musa al-Khwarizmi."
+  },
+  {
+    "id": 1195,
+    "level": 195,
+    "difficulty": 3,
+    "emojis": "🕵️ 🔐 📡",
+    "answer": "ENKRIPSI",
+    "category": "TEKNOLOGI",
+    "hint": "Teknik mengacak isi pesan menjadi kode rahasia agar hanya bisa dibaca oleh penerima sah.",
+    "funFact": "Metode pengacakan pesan sudah digunakan sejak zaman Julius Caesar yang menggeser urutan huruf alfabet demi menjaga rahasia militer."
+  },
+  {
+    "id": 1196,
+    "level": 196,
+    "difficulty": 3,
+    "emojis": "🪞 🏜️ 💧",
+    "answer": "ILUSI OPTIK",
+    "category": "FENOMENA",
+    "hint": "Tipuan visual ketika mata dan otak menafsirkan gambar berbeda dari kenyataan fisiknya.",
+    "funFact": "Fenomena ini membuktikan bahwa penglihatan manusia bukan sekadar rekaman kamera, melainkan hasil tebakan aktif otak dari pola sekitar."
+  },
+  {
+    "id": 1197,
+    "level": 197,
+    "difficulty": 3,
+    "emojis": "💊 🍬 🧠",
+    "answer": "PLASEBO",
+    "category": "KESEHATAN",
+    "hint": "Efek penyembuhan nyata yang dirasakan pasien meski hanya menerima pil kosong tanpa zat aktif.",
+    "funFact": "Kekuatan keyakinan otak dalam efek ini begitu kuat hingga mampu memicu tubuh melepaskan pereda nyeri alami bernama endorfin."
+  },
+  {
+    "id": 1198,
+    "level": 198,
+    "difficulty": 3,
+    "emojis": "🎻 🎹 🎼",
+    "answer": "SIMFONI",
+    "category": "MUSIK",
+    "hint": "Karya musik klasik megah yang dimainkan bersama oleh puluhan pemusik dalam orkestra lengkap.",
+    "funFact": "Komposer legendaris Ludwig van Beethoven menyelesaikan karya kesembilannya yang paling masyhur dalam keadaan hampir tuli total."
+  },
+  {
+    "id": 1199,
+    "level": 199,
+    "difficulty": 3,
+    "emojis": "🖼️ 😊 🇫🇷",
+    "answer": "MONA LISA",
+    "category": "SENI",
+    "hint": "Lukisan potret paling tersohor di dunia karya Leonardo da Vinci dengan senyum penuh misteri.",
+    "funFact": "Karya abad ke-16 ini justru baru mendunia setelah dicuri dari Museum Louvre pada 1911 dan diberitakan koran di seluruh penjuru bumi."
+  },
+  {
+    "id": 1200,
+    "level": 200,
+    "difficulty": 3,
+    "emojis": "🚀 🔴 🔭",
+    "answer": "PLANET MARS",
+    "category": "ASTRONOMI",
+    "hint": "Tetangga Bumi berwarna kemerahan yang menjadi target utama koloni manusia di masa depan.",
+    "funFact": "Warna merah karat di permukaannya berasal dari debu oksida besi, dan di sana berdiri gunung berapi tertinggi di tata surya bernama Olympus Mons."
+  }
+]
