@@ -1,0 +1,1502 @@
+[
+  {
+    "id": 1001,
+    "level": 1,
+    "difficulty": 1,
+    "emojis": "🐛 📚",
+    "answer": "BOOKWORM",
+    "category": "IDIOM",
+    "hint": "Someone who loves reading novels and stories all the time.",
+    "funFact": "The term originally referred to real insects like beetles and moths that chewed through old paper bindings."
+  },
+  {
+    "id": 1002,
+    "level": 2,
+    "difficulty": 1,
+    "emojis": "🔥 🐶",
+    "answer": "HOT DOG",
+    "category": "FOOD",
+    "hint": "A grilled sausage tucked inside a soft sliced bun with mustard.",
+    "funFact": "Americans consume an estimated 20 billion of these ballpark snacks every year, especially during summer."
+  },
+  {
+    "id": 1003,
+    "level": 3,
+    "difficulty": 1,
+    "emojis": "🧈 🪰",
+    "answer": "BUTTERFLY",
+    "category": "ANIMAL",
+    "hint": "A colorful winged insect that transforms from a caterpillar.",
+    "funFact": "These insects taste with their feet, using tiny sensors on their legs to identify host plants for laying eggs."
+  },
+  {
+    "id": 1004,
+    "level": 4,
+    "difficulty": 1,
+    "emojis": "☀️ 🌻",
+    "answer": "SUNFLOWER",
+    "category": "PLANT",
+    "hint": "A tall bright yellow bloom that turns to face the sky.",
+    "funFact": "Young blooms actually track the sun from east to west each day in a botanical behavior called heliotropism."
+  },
+  {
+    "id": 1005,
+    "level": 5,
+    "difficulty": 1,
+    "emojis": "🌧️ 🎀",
+    "answer": "RAINBOW",
+    "category": "NATURE",
+    "hint": "A colorful seven-band arc appearing in the sky after showers.",
+    "funFact": "This colorful sky arc is actually a full circle of light, though the horizon blocks the bottom half from ground level."
+  },
+  {
+    "id": 1006,
+    "level": 6,
+    "difficulty": 1,
+    "emojis": "🍿 🎬",
+    "answer": "CINEMA",
+    "category": "ENTERTAINMENT",
+    "hint": "A dark theater with a giant screen where new films premiere.",
+    "funFact": "The world's first commercial film screening was hosted by the Lumiere brothers in Paris in December 1895."
+  },
+  {
+    "id": 1007,
+    "level": 7,
+    "difficulty": 1,
+    "emojis": "☕ 🍩",
+    "answer": "BREAKFAST",
+    "category": "FOOD",
+    "hint": "The very first meal eaten in the morning to start the day.",
+    "funFact": "The word literally means breaking the overnight fast that occurs while you sleep."
+  },
+  {
+    "id": 1008,
+    "level": 8,
+    "difficulty": 1,
+    "emojis": "⭐ 🐟",
+    "answer": "STARFISH",
+    "category": "ANIMAL",
+    "hint": "A five-armed marine creature resting on ocean reefs.",
+    "funFact": "Despite its name, it is not a true fish and has no brain or blood, pumping seawater through its body instead."
+  },
+  {
+    "id": 1009,
+    "level": 9,
+    "difficulty": 1,
+    "emojis": "❄️ 👨",
+    "answer": "SNOWMAN",
+    "category": "ACTIVITY",
+    "hint": "A frosty figure built from rolled white balls with a carrot nose.",
+    "funFact": "The tallest frosty figure ever recorded stood over 37 meters high in Bethel, Maine, in 2008."
+  },
+  {
+    "id": 1010,
+    "level": 10,
+    "difficulty": 1,
+    "emojis": "🔑 📋",
+    "answer": "KEYBOARD",
+    "category": "TECHNOLOGY",
+    "hint": "A panel of lettered buttons used to type text on computers.",
+    "funFact": "The QWERTY layout was designed in the 1870s to prevent mechanical typewriter metal arms from jamming together."
+  },
+  {
+    "id": 1011,
+    "level": 11,
+    "difficulty": 1,
+    "emojis": "🍯 🌙",
+    "answer": "HONEYMOON",
+    "category": "ROMANCE",
+    "hint": "A celebratory vacation taken by newlyweds right after their wedding.",
+    "funFact": "The phrase comes from an old European custom of drinking fermented nectar wine for a full lunar month after marriage."
+  },
+  {
+    "id": 1012,
+    "level": 12,
+    "difficulty": 1,
+    "emojis": "🎂 🕯️ 🎁",
+    "answer": "BIRTHDAY",
+    "category": "CELEBRATION",
+    "hint": "An annual party marking the exact date someone was born.",
+    "funFact": "Blowing out candles on cake dates back to ancient Greece, where round lit cakes honored the moon goddess Artemis."
+  },
+  {
+    "id": 1013,
+    "level": 13,
+    "difficulty": 1,
+    "emojis": "🚗 🚿",
+    "answer": "CAR WASH",
+    "category": "ACTIVITY",
+    "hint": "A service station where vehicles get scrubbed clean with soapy water.",
+    "funFact": "The first automated vehicle cleaning facility opened in Detroit in 1914 using workers to pull vehicles through a tunnel."
+  },
+  {
+    "id": 1014,
+    "level": 14,
+    "difficulty": 1,
+    "emojis": "🕶️ ☀️",
+    "answer": "SUNGLASSES",
+    "category": "OBJECT",
+    "hint": "Tinted eyewear worn outdoors to shield eyes from harsh glare.",
+    "funFact": "Twelfth-century Chinese judges wore smoky quartz lenses to hide their facial expressions during court trials."
+  },
+  {
+    "id": 1015,
+    "level": 15,
+    "difficulty": 1,
+    "emojis": "🦉 🌙",
+    "answer": "NIGHT OWL",
+    "category": "IDIOM",
+    "hint": "Someone who feels most awake and productive long after midnight.",
+    "funFact": "Sleep chronotypes are partly genetic, meaning late sleepers naturally release melatonin later than early risers."
+  },
+  {
+    "id": 1016,
+    "level": 16,
+    "difficulty": 1,
+    "emojis": "🏠 🤒",
+    "answer": "HOSPITAL",
+    "category": "PLACE",
+    "hint": "A medical center where doctors and nurses treat sick patients.",
+    "funFact": "One of the earliest modern medical centers with specialized wards was established in Baghdad during the 9th century."
+  },
+  {
+    "id": 1017,
+    "level": 17,
+    "difficulty": 1,
+    "emojis": "🐴 🌊",
+    "answer": "SEAHORSE",
+    "category": "ANIMAL",
+    "hint": "A tiny upright ocean swimmer with a curled grasping tail.",
+    "funFact": "Among these unusual marine creatures, the male carries the fertilized eggs in a belly pouch until they hatch."
+  },
+  {
+    "id": 1018,
+    "level": 18,
+    "difficulty": 1,
+    "emojis": "🍞 🔥",
+    "answer": "TOAST",
+    "category": "FOOD",
+    "hint": "Sliced loaf browned crisp with heat and spread with jam.",
+    "funFact": "Ancient Romans routinely scorched bread over flames to preserve it longer before modern refrigeration existed."
+  },
+  {
+    "id": 1019,
+    "level": 19,
+    "difficulty": 1,
+    "emojis": "✈️ 🧳",
+    "answer": "VACATION",
+    "category": "TRAVEL",
+    "hint": "Time away from work or school to relax and explore new places.",
+    "funFact": "Taking regular leisure breaks has been shown to lower stress hormones and improve creative problem-solving."
+  },
+  {
+    "id": 1020,
+    "level": 20,
+    "difficulty": 1,
+    "emojis": "❤️ 📖",
+    "answer": "LOVE STORY",
+    "category": "ROMANCE",
+    "hint": "A heartfelt narrative following two people falling for each other.",
+    "funFact": "The Tale of Genji, written in 11th-century Japan, is widely considered the world's first full-length romantic novel."
+  },
+  {
+    "id": 1021,
+    "level": 21,
+    "difficulty": 1,
+    "emojis": "🎤 🎵",
+    "answer": "KARAOKE",
+    "category": "ENTERTAINMENT",
+    "hint": "Singing popular tracks aloud along to backing instrumental audio.",
+    "funFact": "Invented in Japan in 1971, the word literally translates to empty orchestra."
+  },
+  {
+    "id": 1022,
+    "level": 22,
+    "difficulty": 1,
+    "emojis": "⚽ 🥅",
+    "answer": "SOCCER",
+    "category": "SPORTS",
+    "hint": "The global eleven-a-side pitch game played mostly with feet.",
+    "funFact": "The term actually originated at Oxford University in England in the 1880s as slang for association football."
+  },
+  {
+    "id": 1023,
+    "level": 23,
+    "difficulty": 1,
+    "emojis": "📱 📸",
+    "answer": "SELFIE",
+    "category": "ACTIVITY",
+    "hint": "Snapping a quick front-camera portrait of your own face.",
+    "funFact": "The world's first photographic self-portrait was taken by Robert Cornelius in 1839 using a metal daguerreotype plate."
+  },
+  {
+    "id": 1024,
+    "level": 24,
+    "difficulty": 1,
+    "emojis": "🔥 🏔️",
+    "answer": "VOLCANO",
+    "category": "NATURE",
+    "hint": "A towering peak with a vent that erupts molten rock and ash.",
+    "funFact": "About 75 percent of Earth's active vents lie along the Pacific Rim's Ring of Fire."
+  },
+  {
+    "id": 1025,
+    "level": 25,
+    "difficulty": 1,
+    "emojis": "🧊 🏔️",
+    "answer": "ICEBERG",
+    "category": "NATURE",
+    "hint": "A massive floating block of frozen freshwater drifting in polar seas.",
+    "funFact": "Roughly 90 percent of its mass sits hidden beneath the ocean surface, making it hazardous for ships."
+  },
+  {
+    "id": 1026,
+    "level": 26,
+    "difficulty": 1,
+    "emojis": "⛺ 🌲 🔥",
+    "answer": "CAMPING",
+    "category": "ACTIVITY",
+    "hint": "Sleeping outdoors in a pitched tent beside a crackling wood fire.",
+    "funFact": "Spending a single weekend outdoors without artificial lights can reset your natural circadian sleep clock."
+  },
+  {
+    "id": 1027,
+    "level": 27,
+    "difficulty": 1,
+    "emojis": "👰 🤵 💍",
+    "answer": "WEDDING",
+    "category": "CELEBRATION",
+    "hint": "A joyful ceremony where two partners exchange vows and rings.",
+    "funFact": "Wearing the ring on the fourth left finger traces back to a Roman belief in a vein running straight to the heart."
+  },
+  {
+    "id": 1028,
+    "level": 28,
+    "difficulty": 1,
+    "emojis": "🎓 📜",
+    "answer": "GRADUATION",
+    "category": "CELEBRATION",
+    "hint": "A formal ceremony honoring students who finish their degree.",
+    "funFact": "The tradition of tossing mortarboard caps in the air started at the US Naval Academy in 1912."
+  },
+  {
+    "id": 1029,
+    "level": 29,
+    "difficulty": 1,
+    "emojis": "🌊 🏄 ☀️",
+    "answer": "SURFING",
+    "category": "SPORTS",
+    "hint": "Riding curling ocean waves balanced upright on a sleek board.",
+    "funFact": "Ancient Polynesians and Hawaiians practiced wave-riding centuries before it spread worldwide."
+  },
+  {
+    "id": 1030,
+    "level": 30,
+    "difficulty": 1,
+    "emojis": "🦷 🪥",
+    "answer": "TOOTHBRUSH",
+    "category": "OBJECT",
+    "hint": "A bristled daily hygiene tool used with minty paste every morning.",
+    "funFact": "Modern nylon-bristled versions first hit store shelves in 1938, replacing earlier natural animal hair bristles."
+  },
+  {
+    "id": 1031,
+    "level": 31,
+    "difficulty": 1,
+    "emojis": "🎈 🎪 🤡",
+    "answer": "CIRCUS",
+    "category": "ENTERTAINMENT",
+    "hint": "A traveling big-top show featuring acrobats, jugglers, and comedy acts.",
+    "funFact": "Philip Astley staged the first modern circular ring performance in London in 1768."
+  },
+  {
+    "id": 1032,
+    "level": 32,
+    "difficulty": 1,
+    "emojis": "🐝 🍯",
+    "answer": "HONEY",
+    "category": "FOOD",
+    "hint": "Golden floral nectar turned into a thick natural sweetener by insects.",
+    "funFact": "Archeologists have discovered sealed jars of this sweetener over 3,000 years old in Egyptian tombs that remain edible."
+  },
+  {
+    "id": 1033,
+    "level": 33,
+    "difficulty": 1,
+    "emojis": "🛏️ 💭",
+    "answer": "DREAM",
+    "category": "ACTIVITY",
+    "hint": "Vivid stories and scenes your mind imagines while fast asleep.",
+    "funFact": "People forget roughly 90 percent of their nighttime visions within the first ten minutes of waking up."
+  },
+  {
+    "id": 1034,
+    "level": 34,
+    "difficulty": 1,
+    "emojis": "🎸 🥁 🎤",
+    "answer": "CONCERT",
+    "category": "MUSIC",
+    "hint": "A live musical showcase performed onstage before a cheering crowd.",
+    "funFact": "The largest free musical gathering on record drew over 3.5 million fans to Copacabana Beach in Brazil."
+  },
+  {
+    "id": 1035,
+    "level": 35,
+    "difficulty": 1,
+    "emojis": "🏃 🏁 🏅",
+    "answer": "MARATHON",
+    "category": "SPORTS",
+    "hint": "A grueling 42.195-kilometer long-distance footrace on city roads.",
+    "funFact": "The race honors the Greek messenger Pheidippides, who ran from the battlefield of Marathon to Athens with news of victory."
+  },
+  {
+    "id": 1036,
+    "level": 36,
+    "difficulty": 1,
+    "emojis": "👨‍🍳 🔪 🍲",
+    "answer": "CHEF",
+    "category": "PROFESSION",
+    "hint": "A trained culinary expert who crafts menus in a restaurant kitchen.",
+    "funFact": "Traditional tall pleated hats once symbolized the dozens of different ways a master cook could prepare an egg."
+  },
+  {
+    "id": 1037,
+    "level": 37,
+    "difficulty": 1,
+    "emojis": "💌 🕊️",
+    "answer": "LOVE LETTER",
+    "category": "ROMANCE",
+    "hint": "A handwritten romantic note mailed to someone you adore.",
+    "funFact": "Before instant messaging, trained homing pigeons carried urgent dispatches across hundreds of miles with remarkable accuracy."
+  },
+  {
+    "id": 1038,
+    "level": 38,
+    "difficulty": 1,
+    "emojis": "🚂 💨",
+    "answer": "STEAM TRAIN",
+    "category": "TRANSPORT",
+    "hint": "A vintage iron locomotive powered by boiling water and coal.",
+    "funFact": "The first full-scale railway locomotive made its maiden journey in Wales in 1804."
+  },
+  {
+    "id": 1039,
+    "level": 39,
+    "difficulty": 1,
+    "emojis": "⚡ 🌧️",
+    "answer": "STORM",
+    "category": "WEATHER",
+    "hint": "Fierce atmospheric weather packed with howling winds, rain, and thunder.",
+    "funFact": "A single bolt of lightning heats the air around it to 30,000 degrees Celsius, five times hotter than the sun's surface."
+  },
+  {
+    "id": 1040,
+    "level": 40,
+    "difficulty": 1,
+    "emojis": "💰 🏦",
+    "answer": "SAVINGS",
+    "category": "FINANCE",
+    "hint": "Money set aside steadily in an account for future goals.",
+    "funFact": "Putting even small amounts aside early benefits dramatically from compound interest over decades."
+  },
+  {
+    "id": 1041,
+    "level": 41,
+    "difficulty": 1,
+    "emojis": "✂️ 💈 💇",
+    "answer": "HAIRCUT",
+    "category": "ACTIVITY",
+    "hint": "Getting your locks trimmed and styled neatly at a salon or shop.",
+    "funFact": "Human strands grow an average of 1.2 centimeters per month, adding up to about 15 centimeters each year."
+  },
+  {
+    "id": 1042,
+    "level": 42,
+    "difficulty": 1,
+    "emojis": "🌌 🔭 ⭐",
+    "answer": "ASTRONOMY",
+    "category": "SCIENCE",
+    "hint": "The scientific study of stars, galaxies, and distant celestial bodies.",
+    "funFact": "Looking up at night means gazing into the past, since starlight can take thousands of years to reach Earth."
+  },
+  {
+    "id": 1043,
+    "level": 43,
+    "difficulty": 1,
+    "emojis": "👦 👓 ⚡",
+    "answer": "HARRY POTTER",
+    "category": "MOVIE",
+    "hint": "A young bespectacled wizard with a lightning scar attending Hogwarts.",
+    "funFact": "The first manuscript was turned down by twelve publishers before becoming one of history's bestselling series."
+  },
+  {
+    "id": 1044,
+    "level": 44,
+    "difficulty": 1,
+    "emojis": "🌲 🔥 🚒",
+    "answer": "FOREST FIRE",
+    "category": "NATURE",
+    "hint": "A fierce uncontrolled blaze sweeping rapidly across dry woodland.",
+    "funFact": "Controlled small burns actually help many pine ecosystems clear dead brush and sprout new seeds."
+  },
+  {
+    "id": 1045,
+    "level": 45,
+    "difficulty": 1,
+    "emojis": "🌧️ ☂️ 🥾",
+    "answer": "RAINY DAY",
+    "category": "WEATHER",
+    "hint": "A gloomy overcast afternoon when umbrellas and boots are essential.",
+    "funFact": "The earthy scent released when droplets hit dry soil is called petrichor, produced by plant oils and soil bacteria."
+  },
+  {
+    "id": 1046,
+    "level": 46,
+    "difficulty": 1,
+    "emojis": "🌞 👓 🏖️",
+    "answer": "SUNBATHING",
+    "category": "ACTIVITY",
+    "hint": "Lounging on warm sand to soak up bright midday rays.",
+    "funFact": "Just 10 to 15 minutes of gentle morning sunlight helps human skin synthesize vital vitamin D."
+  },
+  {
+    "id": 1047,
+    "level": 47,
+    "difficulty": 1,
+    "emojis": "📦 🚚 🏠",
+    "answer": "DELIVERY",
+    "category": "ACTIVITY",
+    "hint": "Bringing ordered parcels right to your front doorstep.",
+    "funFact": "Modern barcode tracking lets logistics networks sort millions of parcels every hour with near-zero error."
+  },
+  {
+    "id": 1048,
+    "level": 48,
+    "difficulty": 1,
+    "emojis": "🦁 🌊",
+    "answer": "SEA LION",
+    "category": "ANIMAL",
+    "hint": "A playful whiskered marine mammal known for barking on coastal rocks.",
+    "funFact": "Unlike true seals, these sleek swimmers have visible external ear flaps and can walk on all four flippers on land."
+  },
+  {
+    "id": 1049,
+    "level": 49,
+    "difficulty": 1,
+    "emojis": "☕ 🧊 🥛",
+    "answer": "ICED COFFEE",
+    "category": "DRINK",
+    "hint": "A chilled caffeinated beverage blended with milk over frozen cubes.",
+    "funFact": "One of the earliest cold caffeine drinks, Mazagran, originated in Algeria in the 1840s."
+  },
+  {
+    "id": 1050,
+    "level": 50,
+    "difficulty": 1,
+    "emojis": "🌽 💥 🧈",
+    "answer": "POPCORN",
+    "category": "FOOD",
+    "hint": "Fluffy puffed kernels served warm and salted during movie nights.",
+    "funFact": "Archeologists found puffed kernels in New Mexico caves dating back more than 5,000 years."
+  },
+  {
+    "id": 1051,
+    "level": 51,
+    "difficulty": 2,
+    "emojis": "🔥 🧱 💻",
+    "answer": "FIREWALL",
+    "category": "TECHNOLOGY",
+    "hint": "A digital security barrier blocking unauthorized network traffic.",
+    "funFact": "Its name comes from physical brick barriers built inside buildings to stop real blazes from spreading between rooms."
+  },
+  {
+    "id": 1052,
+    "level": 52,
+    "difficulty": 2,
+    "emojis": "🧊 🚢 💔",
+    "answer": "TITANIC",
+    "category": "MOVIE",
+    "hint": "A tragic ocean liner romance doomed by a frozen Atlantic collision.",
+    "funFact": "James Cameron's blockbuster cost more to film than the real vessel cost to construct in 1912."
+  },
+  {
+    "id": 1053,
+    "level": 53,
+    "difficulty": 2,
+    "emojis": "🧠 🧼 🌀",
+    "answer": "BRAINWASH",
+    "category": "IDIOM",
+    "hint": "Manipulating someone's mind relentlessly until their beliefs change.",
+    "funFact": "The term entered English in the 1950s as a literal translation of a phrase meaning to cleanse the mind."
+  },
+  {
+    "id": 1054,
+    "level": 54,
+    "difficulty": 2,
+    "emojis": "🗺️ ❌ 💰",
+    "answer": "TREASURE",
+    "category": "OBJECT",
+    "hint": "Hidden gold and jewels hunted down by following a marked chart.",
+    "funFact": "Maps marked with a giant red X were actually invented by Robert Louis Stevenson's 1883 novel, not real pirates."
+  },
+  {
+    "id": 1055,
+    "level": 55,
+    "difficulty": 2,
+    "emojis": "🛏️ 👀 🕒",
+    "answer": "INSOMNIA",
+    "category": "HEALTH",
+    "hint": "Lying wide awake at 3 AM unable to drift off despite exhaustion.",
+    "funFact": "Roughly one in three adults experiences short-term sleeplessness triggered by stress or late-night screen glare."
+  },
+  {
+    "id": 1056,
+    "level": 56,
+    "difficulty": 2,
+    "emojis": "🗣️ 👂 🤫",
+    "answer": "GOSSIP",
+    "category": "ACTIVITY",
+    "hint": "Whispered rumors about other people's private lives spreading fast.",
+    "funFact": "Psychology studies estimate humans spend about 52 minutes a day talking about others, mostly sharing neutral updates."
+  },
+  {
+    "id": 1057,
+    "level": 57,
+    "difficulty": 2,
+    "emojis": "🌕 🚶 🕺",
+    "answer": "MOONWALK",
+    "category": "MUSIC",
+    "hint": "A famous gliding dance move that makes feet look like they slide backward.",
+    "funFact": "Michael Jackson made the illusion iconic on television in 1983, though earlier jazz dancers performed similar steps."
+  },
+  {
+    "id": 1058,
+    "level": 58,
+    "difficulty": 2,
+    "emojis": "🕷️ 🧑 🕸️",
+    "answer": "SPIDERMAN",
+    "category": "MOVIE",
+    "hint": "A red-and-blue masked hero swinging across New York skyscrapers.",
+    "funFact": "Created by Stan Lee and Steve Ditko in 1962, he broke comic norms by being a relatable teenager with everyday bills."
+  },
+  {
+    "id": 1059,
+    "level": 59,
+    "difficulty": 2,
+    "emojis": "🐱 🐟 💻",
+    "answer": "CATFISH",
+    "category": "IDIOM",
+    "hint": "Using a fake online persona to deceive someone romantically.",
+    "funFact": "The slang meaning surged after a 2010 documentary compared online tricksters to tank predators keeping codfish alert."
+  },
+  {
+    "id": 1060,
+    "level": 60,
+    "difficulty": 2,
+    "emojis": "❄️ 🦶 💍",
+    "answer": "COLD FEET",
+    "category": "IDIOM",
+    "hint": "Sudden nervous hesitation right before a huge life commitment.",
+    "funFact": "The expression likely began as European card-player slang for someone withdrawing from a high-stakes bet."
+  },
+  {
+    "id": 1061,
+    "level": 61,
+    "difficulty": 2,
+    "emojis": "🦷 🧚 💰",
+    "answer": "TOOTH FAIRY",
+    "category": "TRADITION",
+    "hint": "A magical visitor who swaps a lost baby molar under a pillow for coins.",
+    "funFact": "This charming bedtime legend only became widespread in Western households during the early 20th century."
+  },
+  {
+    "id": 1062,
+    "level": 62,
+    "difficulty": 2,
+    "emojis": "🕵️ 🔎 👣",
+    "answer": "DETECTIVE",
+    "category": "PROFESSION",
+    "hint": "A sharp investigator solving crimes by piecing together subtle clues.",
+    "funFact": "Fictional sleuth Sherlock Holmes holds the record as the most portrayed human literary character in film and television."
+  },
+  {
+    "id": 1063,
+    "level": 63,
+    "difficulty": 2,
+    "emojis": "🚗 🚗 😡",
+    "answer": "TRAFFIC JAM",
+    "category": "TRANSPORT",
+    "hint": "Bumper-to-bumper gridlock where commuters crawl at a snail's pace.",
+    "funFact": "Phantom gridlocks can form with zero accidents when one driver taps the brakes and creates a backward ripple wave."
+  },
+  {
+    "id": 1064,
+    "level": 64,
+    "difficulty": 2,
+    "emojis": "👻 🏠 😱",
+    "answer": "HAUNTED",
+    "category": "ENTERTAINMENT",
+    "hint": "Eerie spooky halls filled with jump scares at autumn attractions.",
+    "funFact": "Safe thrills trigger adrenaline and endorphins together, explaining why many visitors laugh right after screaming."
+  },
+  {
+    "id": 1065,
+    "level": 65,
+    "difficulty": 2,
+    "emojis": "🧠 💡 ✨",
+    "answer": "BRAINSTORM",
+    "category": "ACTIVITY",
+    "hint": "Generating a flurry of fresh creative ideas rapidly with a group.",
+    "funFact": "Advertising executive Alex Osborn coined the technique in 1941, insisting no idea be criticized during the first round."
+  },
+  {
+    "id": 1066,
+    "level": 66,
+    "difficulty": 2,
+    "emojis": "💸 🕳️",
+    "answer": "BANKRUPT",
+    "category": "FINANCE",
+    "hint": "Running completely out of funds and unable to pay off debts.",
+    "funFact": "The word comes from Italian banca rotta, meaning broken bench, after medieval lenders smashed failed merchants' tables."
+  },
+  {
+    "id": 1067,
+    "level": 67,
+    "difficulty": 2,
+    "emojis": "📸 📰 🌟",
+    "answer": "PAPARAZZI",
+    "category": "PROFESSION",
+    "hint": "Celebrity photographers chasing candid snapshots of famous stars.",
+    "funFact": "The word comes from a pushy news photographer character named Paparazzo in Fellini's 1960 film La Dolce Vita."
+  },
+  {
+    "id": 1068,
+    "level": 68,
+    "difficulty": 2,
+    "emojis": "🌊 🏚️ ⚠️",
+    "answer": "TSUNAMI",
+    "category": "DISASTER",
+    "hint": "Towering destructive ocean waves unleashed by an undersea earthquake.",
+    "funFact": "In deep open water these waves race as fast as a jetliner at 800 km/h before slowing and towering near shore."
+  },
+  {
+    "id": 1069,
+    "level": 69,
+    "difficulty": 2,
+    "emojis": "🗼 🥐 🇫🇷",
+    "answer": "PARIS",
+    "category": "CITY",
+    "hint": "A romantic European capital famed for its iron lattice tower and pastries.",
+    "funFact": "Its iconic iron tower was built as a temporary 1889 World's Fair exhibit and almost demolished twenty years later."
+  },
+  {
+    "id": 1070,
+    "level": 70,
+    "difficulty": 2,
+    "emojis": "🍵 👘 🇯🇵",
+    "answer": "JAPAN",
+    "category": "COUNTRY",
+    "hint": "The Land of the Rising Sun famed for tea ceremonies and blossoms.",
+    "funFact": "This island nation comprises over 6,800 islands, though nearly all residents live on its four main islands."
+  },
+  {
+    "id": 1071,
+    "level": 71,
+    "difficulty": 2,
+    "emojis": "🐪 🔺 🏜️",
+    "answer": "EGYPT",
+    "category": "COUNTRY",
+    "hint": "An ancient Nile civilization home to colossal stone pyramids.",
+    "funFact": "The Great Pyramid of Giza stood as Earth's tallest human-made structure for nearly 3,800 consecutive years."
+  },
+  {
+    "id": 1072,
+    "level": 72,
+    "difficulty": 2,
+    "emojis": "🦇 🦸 🌃",
+    "answer": "BATMAN",
+    "category": "MOVIE",
+    "hint": "A brooding masked vigilante protecting Gotham using gadgets and wits.",
+    "funFact": "Unlike most comic icons, he possesses no innate superpowers and relies entirely on training, intellect, and gear."
+  },
+  {
+    "id": 1073,
+    "level": 73,
+    "difficulty": 2,
+    "emojis": "🧊 ❄️ 👸",
+    "answer": "FROZEN",
+    "category": "MOVIE",
+    "hint": "An animated tale of two royal sisters and uncontrollable winter magic.",
+    "funFact": "Its signature ballad was officially dubbed into more than 40 languages and won the Academy Award for Best Original Song."
+  },
+  {
+    "id": 1074,
+    "level": 74,
+    "difficulty": 2,
+    "emojis": "🤖 ❤️ 🌱",
+    "answer": "WALL E",
+    "category": "MOVIE",
+    "hint": "A lonely trash-compacting robot on Earth who discovers a tiny sprout.",
+    "funFact": "Nearly the first 40 minutes contain almost no spoken dialogue, relying on expressive animation and sound design."
+  },
+  {
+    "id": 1075,
+    "level": 75,
+    "difficulty": 2,
+    "emojis": "🚀 🌕 👨‍🚀",
+    "answer": "ASTRONAUT",
+    "category": "PROFESSION",
+    "hint": "A trained space explorer orbiting Earth in zero gravity.",
+    "funFact": "Explorers can grow up to 5 centimeters taller in orbit because the spine decompresses without downward pull."
+  },
+  {
+    "id": 1076,
+    "level": 76,
+    "difficulty": 2,
+    "emojis": "🎭 😂 😢",
+    "answer": "THEATER",
+    "category": "ENTERTAINMENT",
+    "hint": "Live stage drama performed by actors directly before an audience.",
+    "funFact": "The classic smiling and weeping masks come from ancient Greece, symbolizing comedy and tragedy."
+  },
+  {
+    "id": 1077,
+    "level": 77,
+    "difficulty": 2,
+    "emojis": "🧪 🔬 👩‍🔬",
+    "answer": "SCIENTIST",
+    "category": "PROFESSION",
+    "hint": "A researcher running lab experiments to uncover how nature works.",
+    "funFact": "Marie Curie remains the only person ever to win Nobel Prizes in two distinct scientific fields: physics and chemistry."
+  },
+  {
+    "id": 1078,
+    "level": 78,
+    "difficulty": 2,
+    "emojis": "🕯️ 💡 ❌",
+    "answer": "BLACKOUT",
+    "category": "DISASTER",
+    "hint": "A sudden power grid failure plunging entire neighborhoods into darkness.",
+    "funFact": "One of history's largest power outages hit India in 2012, temporarily affecting over 600 million people."
+  },
+  {
+    "id": 1079,
+    "level": 79,
+    "difficulty": 2,
+    "emojis": "🎤 📺 🎙️",
+    "answer": "PODCAST",
+    "category": "TECHNOLOGY",
+    "hint": "On-demand digital audio episodes streamed anytime on your phone.",
+    "funFact": "The name blends iPod and broadcast and was first coined by journalist Ben Hammersley in 2004."
+  },
+  {
+    "id": 1080,
+    "level": 80,
+    "difficulty": 2,
+    "emojis": "💎 ⛏️ 🟩",
+    "answer": "MINECRAFT",
+    "category": "GAME",
+    "hint": "A blocky sandbox world where players dig ore and build anything.",
+    "funFact": "It stands as the bestselling video game in history with over 300 million copies sold across all platforms."
+  },
+  {
+    "id": 1081,
+    "level": 81,
+    "difficulty": 2,
+    "emojis": "🍄 👨 🧢",
+    "answer": "MARIO",
+    "category": "GAME",
+    "hint": "A mustachioed red-capped plumber jumping through worlds to save a princess.",
+    "funFact": "Creator Shigeru Miyamoto originally named the iconic jumper Jumpman before renaming him in 1981."
+  },
+  {
+    "id": 1082,
+    "level": 82,
+    "difficulty": 2,
+    "emojis": "🥋 ⬛ 🏆",
+    "answer": "BLACK BELT",
+    "category": "SPORTS",
+    "hint": "A prestigious martial arts rank earned after years of disciplined training.",
+    "funFact": "In traditional Japanese martial arts, earning this rank symbolizes the true beginning of mastery rather than the end."
+  },
+  {
+    "id": 1083,
+    "level": 83,
+    "difficulty": 2,
+    "emojis": "🌋 🌊 🌏",
+    "answer": "RING OF FIRE",
+    "category": "NATURE",
+    "hint": "A horseshoe Pacific belt where most of Earth's quakes and eruptions strike.",
+    "funFact": "Around 90 percent of the planet's earthquakes occur along this vast tectonic boundary."
+  },
+  {
+    "id": 1084,
+    "level": 84,
+    "difficulty": 2,
+    "emojis": "🎯 🏹 🍎",
+    "answer": "ARCHERY",
+    "category": "SPORTS",
+    "hint": "Aiming feathered shafts at a bullseye using a taut curved bow.",
+    "funFact": "This precision sport dates back over 20,000 years and debuted in the modern Olympic Games in 1900."
+  },
+  {
+    "id": 1085,
+    "level": 85,
+    "difficulty": 2,
+    "emojis": "🧱 🎨 🏙️",
+    "answer": "GRAFFITI",
+    "category": "ENTERTAINMENT",
+    "hint": "Bold spray-painted street artwork brightening urban brick walls.",
+    "funFact": "Ancient Romans also scribbled jokes and political slogans on city walls, preserved for millennia in Pompeii."
+  },
+  {
+    "id": 1086,
+    "level": 86,
+    "difficulty": 2,
+    "emojis": "🤫 📚 🏛️",
+    "answer": "LIBRARY",
+    "category": "PLACE",
+    "hint": "A quiet public hall packed with shelves of books anyone can borrow.",
+    "funFact": "The ancient Great Hall of Alexandria once housed hundreds of thousands of papyrus scrolls from across the classical world."
+  },
+  {
+    "id": 1087,
+    "level": 87,
+    "difficulty": 2,
+    "emojis": "🔥 🌶️ 🥵",
+    "answer": "SPICY",
+    "category": "FOOD",
+    "hint": "A fiery mouth-burning sensation triggered by hot chili peppers.",
+    "funFact": "Milk cools chili heat far better than water because milk fats dissolve capsaicin molecules."
+  },
+  {
+    "id": 1088,
+    "level": 88,
+    "difficulty": 2,
+    "emojis": "🕰️ 🏃 😰",
+    "answer": "RUNNING LATE",
+    "category": "ACTIVITY",
+    "hint": "Rushing frantically out the door because you missed your schedule.",
+    "funFact": "In Japan, rail operators issue official delay slips to commuters if a train arrives even a few minutes behind schedule."
+  },
+  {
+    "id": 1089,
+    "level": 89,
+    "difficulty": 2,
+    "emojis": "🌡️ 🤒 💊",
+    "answer": "FEVER",
+    "category": "HEALTH",
+    "hint": "Elevated body temperature signaling your immune system is fighting germs.",
+    "funFact": "A mild temperature rise is actually a helpful natural defense that slows down bacterial and viral replication."
+  },
+  {
+    "id": 1090,
+    "level": 90,
+    "difficulty": 2,
+    "emojis": "🏆 🥇 😭",
+    "answer": "CHAMPION",
+    "category": "SPORTS",
+    "hint": "The number-one victor lifting the trophy on the top podium step.",
+    "funFact": "Olympic gold medals since 1912 have been made mostly of sterling silver plated with at least six grams of pure gold."
+  },
+  {
+    "id": 1091,
+    "level": 91,
+    "difficulty": 2,
+    "emojis": "🔋 📉 📱",
+    "answer": "LOW BATTERY",
+    "category": "TECHNOLOGY",
+    "hint": "The dreaded red icon warning your phone is seconds from shutting off.",
+    "funFact": "Lithium-ion cells last longest when kept mostly between 20 and 80 percent charge instead of draining to zero."
+  },
+  {
+    "id": 1092,
+    "level": 92,
+    "difficulty": 2,
+    "emojis": "🍰 🚶 😌",
+    "answer": "PIECE OF CAKE",
+    "category": "IDIOM",
+    "hint": "Something effortless and super easy to accomplish without breaking a sweat.",
+    "funFact": "The phrase grew popular in the 1930s, comparing simple tasks to winning a dessert prize at a country fair."
+  },
+  {
+    "id": 1093,
+    "level": 93,
+    "difficulty": 2,
+    "emojis": "🐷 ✈️ ☁️",
+    "answer": "WHEN PIGS FLY",
+    "category": "IDIOM",
+    "hint": "A humorous way to say something will absolutely never happen.",
+    "funFact": "Variants of this playful expression have appeared in English literature since at least the 1600s."
+  },
+  {
+    "id": 1094,
+    "level": 94,
+    "difficulty": 2,
+    "emojis": "🛋️ 🥔 📺",
+    "answer": "COUCH POTATO",
+    "category": "IDIOM",
+    "hint": "Someone who spends endless hours lounging lazily in front of television.",
+    "funFact": "Artist Robert Armstrong coined this playful slang in 1976 while poking fun at nonstop TV marathons."
+  },
+  {
+    "id": 1095,
+    "level": 95,
+    "difficulty": 2,
+    "emojis": "⏰ 🐦 🐛",
+    "answer": "EARLY BIRD",
+    "category": "IDIOM",
+    "hint": "A morning person who wakes up at dawn and gets things done first.",
+    "funFact": "The proverb about waking first to get the best reward has been traced back to William Camden in 1605."
+  },
+  {
+    "id": 1096,
+    "level": 96,
+    "difficulty": 2,
+    "emojis": "🔥 🦊 🌐",
+    "answer": "FIREFOX",
+    "category": "BRAND",
+    "hint": "A famous open-source web browser symbolized by a blazing orange animal.",
+    "funFact": "Despite its name and logo, the mascot is actually inspired by the adorable Himalayan red panda."
+  },
+  {
+    "id": 1097,
+    "level": 97,
+    "difficulty": 2,
+    "emojis": "🌊 🏖️ 🏝️",
+    "answer": "PARADISE",
+    "category": "TRAVEL",
+    "hint": "A blissful tropical getaway with turquoise waters and swaying palms.",
+    "funFact": "The word traces back to ancient Persian pairidaeza, originally describing walled royal gardens."
+  },
+  {
+    "id": 1098,
+    "level": 98,
+    "difficulty": 2,
+    "emojis": "🦷 🍬 😭",
+    "answer": "TOOTHACHE",
+    "category": "HEALTH",
+    "hint": "A sharp throbbing pain inside your jaw often caused by cavities.",
+    "funFact": "Enamel covering our teeth is the hardest mineral substance in the entire human body, stronger than bone."
+  },
+  {
+    "id": 1099,
+    "level": 99,
+    "difficulty": 2,
+    "emojis": "❄️ ☃️ 🎄",
+    "answer": "WINTER",
+    "category": "NATURE",
+    "hint": "The chilliest season of the year filled with frosty winds and snowfall.",
+    "funFact": "Snowflakes are actually clear ice crystals; they appear white only because their facets scatter all wavelengths of light."
+  },
+  {
+    "id": 1100,
+    "level": 100,
+    "difficulty": 2,
+    "emojis": "🧭 🗺️ ⛵",
+    "answer": "VOYAGE",
+    "category": "TRAVEL",
+    "hint": "A grand long-distance sea expedition navigating across vast oceans.",
+    "funFact": "Ancient Polynesian wayfinders crossed thousands of miles of open Pacific using only stars, swells, and seabirds."
+  },
+  {
+    "id": 1101,
+    "level": 101,
+    "difficulty": 2,
+    "emojis": "💸 🛍️ 💳",
+    "answer": "SHOPPING",
+    "category": "ACTIVITY",
+    "hint": "Browsing aisles or online stores to buy clothes, gifts, and goods.",
+    "funFact": "Psychologists call buying small treats retail therapy because making choices briefly boosts dopamine and a sense of control."
+  },
+  {
+    "id": 1102,
+    "level": 102,
+    "difficulty": 2,
+    "emojis": "🍀 🪙 🎰",
+    "answer": "JACKPOT",
+    "category": "GAME",
+    "hint": "Hitting the ultimate lucky grand prize in a single spin or draw.",
+    "funFact": "The term originally came from 19th-century poker, where players needed a pair of jacks or better to open the pot."
+  },
+  {
+    "id": 1103,
+    "level": 103,
+    "difficulty": 2,
+    "emojis": "🎤 🔊 📢",
+    "answer": "SPEECH",
+    "category": "ACTIVITY",
+    "hint": "Delivering an inspiring formal address onstage before an audience.",
+    "funFact": "Fear of addressing a crowd, known as glossophobia, ranks among the most common human phobias worldwide."
+  },
+  {
+    "id": 1104,
+    "level": 104,
+    "difficulty": 2,
+    "emojis": "🌧️ 🚗 💤",
+    "answer": "DROWSY",
+    "category": "HEALTH",
+    "hint": "Heavy-eyed sleepiness making it tough to stay alert behind the wheel.",
+    "funFact": "Yawning is genuinely contagious because it links to mirror-neuron circuits tied to human empathy."
+  },
+  {
+    "id": 1105,
+    "level": 105,
+    "difficulty": 2,
+    "emojis": "🔔 🐱 🚪",
+    "answer": "DORAEMON",
+    "category": "ENTERTAINMENT",
+    "hint": "A beloved blue robotic cat from the future with a gadget-filled pocket.",
+    "funFact": "In the original manga lore, he started out yellow with ears before a robotic mouse nibbled them away."
+  },
+  {
+    "id": 1106,
+    "level": 106,
+    "difficulty": 3,
+    "emojis": "🍎 ⬇️ 🌍",
+    "answer": "GRAVITY",
+    "category": "SCIENCE",
+    "hint": "The invisible cosmic pull keeping feet on ground and planets in orbit.",
+    "funFact": "The Moon's pull is only one-sixth of Earth's, so a 60 kg person here would feel like 10 kg on the lunar surface."
+  },
+  {
+    "id": 1107,
+    "level": 107,
+    "difficulty": 3,
+    "emojis": "🐴 🪵 🏛️",
+    "answer": "TROJAN HORSE",
+    "category": "HISTORY",
+    "hint": "An ancient wooden decoy used by Greek warriors to sneak inside enemy walls.",
+    "funFact": "Today cybersecurity experts borrow the name for sneaky malware disguised as harmless everyday software."
+  },
+  {
+    "id": 1108,
+    "level": 108,
+    "difficulty": 3,
+    "emojis": "🎭 😊 🗡️",
+    "answer": "TWO FACED",
+    "category": "IDIOM",
+    "hint": "Pretending to be warm and loyal while secretly betraying someone.",
+    "funFact": "Roman god Janus was depicted with twin faces looking past and future, giving the month of January its name."
+  },
+  {
+    "id": 1109,
+    "level": 109,
+    "difficulty": 3,
+    "emojis": "🐊 😭 👁️",
+    "answer": "FAKE TEARS",
+    "category": "IDIOM",
+    "hint": "Insincere weeping put on purely for sympathy or drama.",
+    "funFact": "Crocodiles really do shed moisture while eating, not out of remorse but to lubricate eyes and expel excess salt."
+  },
+  {
+    "id": 1110,
+    "level": 110,
+    "difficulty": 3,
+    "emojis": "☀️ 🌑 🌍",
+    "answer": "ECLIPSE",
+    "category": "ASTRONOMY",
+    "hint": "A rare celestial alignment casting shadow across the sun or moon.",
+    "funFact": "Total solar alignments look so exact because the sun is roughly 400 times wider and 400 times farther than the moon."
+  },
+  {
+    "id": 1111,
+    "level": 111,
+    "difficulty": 3,
+    "emojis": "🕳️ 🌌 ⏳",
+    "answer": "BLACK HOLE",
+    "category": "ASTRONOMY",
+    "hint": "A dense region of spacetime whose pull traps even rays of light.",
+    "funFact": "Astronomers captured the very first direct image of one in April 2019 using an Earth-sized radio telescope network."
+  },
+  {
+    "id": 1112,
+    "level": 112,
+    "difficulty": 3,
+    "emojis": "🐑 🖤 👨‍👩‍👧",
+    "answer": "BLACK SHEEP",
+    "category": "IDIOM",
+    "hint": "An unconventional outsider who stands apart from the rest of the family.",
+    "funFact": "Wool from dark-fleeced flock members was once less prized because it could not easily be dyed bright colors."
+  },
+  {
+    "id": 1113,
+    "level": 113,
+    "difficulty": 3,
+    "emojis": "🧬 🔬 🐑",
+    "answer": "CLONING",
+    "category": "SCIENCE",
+    "hint": "Creating a genetically identical biological copy of a living organism.",
+    "funFact": "Dolly, born in Scotland in 1996, became the first mammal ever created from an adult body cell."
+  },
+  {
+    "id": 1114,
+    "level": 114,
+    "difficulty": 3,
+    "emojis": "⏳ 🏜️ 🐪",
+    "answer": "MIRAGE",
+    "category": "NATURE",
+    "hint": "A shimmering optical illusion of water appearing across blistering desert sand.",
+    "funFact": "It forms when light bends sharply between scorching air hugging the ground and cooler air layers above."
+  },
+  {
+    "id": 1115,
+    "level": 115,
+    "difficulty": 3,
+    "emojis": "🌌 💚 ❄️",
+    "answer": "AURORA",
+    "category": "NATURE",
+    "hint": "Glowing ribbons of emerald and violet dancing across polar night skies.",
+    "funFact": "These light curtains spark when solar wind particles collide with oxygen and nitrogen high in Earth's atmosphere."
+  },
+  {
+    "id": 1116,
+    "level": 116,
+    "difficulty": 3,
+    "emojis": "🕰️ ⏮️ 🚗",
+    "answer": "TIME MACHINE",
+    "category": "SCIENCE",
+    "hint": "A sci-fi contraption built to leap backward or forward across eras.",
+    "funFact": "Under Einstein's relativity, traveling into the future is theoretically real if you move close to light speed."
+  },
+  {
+    "id": 1117,
+    "level": 117,
+    "difficulty": 3,
+    "emojis": "🔥 🦅 ✨",
+    "answer": "PHOENIX",
+    "category": "HISTORY",
+    "hint": "A mythical radiant bird reborn afresh from its own smoldering ashes.",
+    "funFact": "Across ancient Greek and Egyptian lore, this fiery emblem symbolized renewal, resilience, and immortality."
+  },
+  {
+    "id": 1118,
+    "level": 118,
+    "difficulty": 3,
+    "emojis": "🏛️ 🌊 🔱",
+    "answer": "ATLANTIS",
+    "category": "HISTORY",
+    "hint": "A fabled advanced island civilization said to vanish beneath the waves.",
+    "funFact": "Greek philosopher Plato first introduced the sunken metropolis around 360 BC in his dialogues Timaeus and Critias."
+  },
+  {
+    "id": 1119,
+    "level": 119,
+    "difficulty": 3,
+    "emojis": "⚡ 🪁 🔑",
+    "answer": "LIGHTNING",
+    "category": "SCIENCE",
+    "hint": "A giant natural sky spark famously tested with a kite during a storm.",
+    "funFact": "Benjamin Franklin's 1752 storm experiment showed atmospheric sparks share the exact same electrical nature as lab static."
+  },
+  {
+    "id": 1120,
+    "level": 120,
+    "difficulty": 3,
+    "emojis": "🕌 🏛️ 🇮🇳",
+    "answer": "TAJ MAHAL",
+    "category": "TRAVEL",
+    "hint": "A gleaming ivory marble mausoleum built in India as an enduring monument of love.",
+    "funFact": "Construction employed roughly 20,000 artisans and over 1,000 elephants hauling marble across 22 years."
+  },
+  {
+    "id": 1121,
+    "level": 121,
+    "difficulty": 3,
+    "emojis": "🧱 🐉 🇨🇳",
+    "answer": "GREAT WALL",
+    "category": "HISTORY",
+    "hint": "An immense ancient stone fortification snaking across northern mountains.",
+    "funFact": "Contrary to popular myth, astronauts confirm this monument is far too narrow to spot from the Moon with naked eyes."
+  },
+  {
+    "id": 1122,
+    "level": 122,
+    "difficulty": 3,
+    "emojis": "🦠 💉 🛡️",
+    "answer": "VACCINE",
+    "category": "HEALTH",
+    "hint": "A medical shield training your immune system to defeat dangerous pathogens.",
+    "funFact": "Edward Jenner pioneered the first version in 1796 using mild cowpox to protect against deadly smallpox."
+  },
+  {
+    "id": 1123,
+    "level": 123,
+    "difficulty": 3,
+    "emojis": "🌱 ☀️ 💨",
+    "answer": "OXYGEN",
+    "category": "SCIENCE",
+    "hint": "Life-giving breathable gas released into our atmosphere by sunlit greenery.",
+    "funFact": "Roughly half of Earth's breathable supply comes not from land forests, but from microscopic ocean phytoplankton."
+  },
+  {
+    "id": 1124,
+    "level": 124,
+    "difficulty": 3,
+    "emojis": "🌊 🌙 ⬆️",
+    "answer": "OCEAN TIDE",
+    "category": "NATURE",
+    "hint": "The rhythmic daily rising and falling of coastal sea levels.",
+    "funFact": "Coastal surges are driven primarily by the lunar gravitational pull combined with Earth's daily spin."
+  },
+  {
+    "id": 1125,
+    "level": 125,
+    "difficulty": 3,
+    "emojis": "⚔️ 🛡️ 🏟️",
+    "answer": "GLADIATOR",
+    "category": "HISTORY",
+    "hint": "An armed arena fighter entertaining roaring crowds in ancient Rome.",
+    "funFact": "Unlike movie myths, bouts rarely ended in death because training skilled arena fighters was extraordinarily expensive."
+  },
+  {
+    "id": 1126,
+    "level": 126,
+    "difficulty": 3,
+    "emojis": "👑 🦁 🇸🇬",
+    "answer": "SINGAPORE",
+    "category": "COUNTRY",
+    "hint": "A sleek modern island city-state famed for its iconic Merlion statue.",
+    "funFact": "Its name stems from Sanskrit words meaning Lion City, coined by Prince Sang Nila Utama in the 13th century."
+  },
+  {
+    "id": 1127,
+    "level": 127,
+    "difficulty": 3,
+    "emojis": "🧭 🔺 ✈️",
+    "answer": "BERMUDA",
+    "category": "NATURE",
+    "hint": "A notorious Atlantic triangle linked to tales of vanishing vessels.",
+    "funFact": "Coast Guard data confirms ships and planes disappear there at no higher rate than other busy sea lanes."
+  },
+  {
+    "id": 1128,
+    "level": 128,
+    "difficulty": 3,
+    "emojis": "🧊 🏔️ 🇳🇵",
+    "answer": "EVEREST",
+    "category": "NATURE",
+    "hint": "Earth's tallest mountain peak soaring over 8,800 meters in the Himalayas.",
+    "funFact": "Tectonic collision between India and Eurasia still pushes this summit upward by about 4 millimeters every year."
+  },
+  {
+    "id": 1129,
+    "level": 129,
+    "difficulty": 3,
+    "emojis": "📡 🛰️ 🗺️",
+    "answer": "SATELLITE",
+    "category": "TECHNOLOGY",
+    "hint": "An orbiting spacecraft beaming GPS navigation, weather, and signals down.",
+    "funFact": "Humanity's first artificial orbiter, Sputnik 1, launched into space on October 4, 1957."
+  },
+  {
+    "id": 1130,
+    "level": 130,
+    "difficulty": 3,
+    "emojis": "🦴 🦖 ⛏️",
+    "answer": "FOSSIL",
+    "category": "SCIENCE",
+    "hint": "Mineralized prehistoric bones or tracks preserved in stone for millions of years.",
+    "funFact": "Fewer than one percent of prehistoric species ever fossilize because rapid sediment burial is required."
+  },
+  {
+    "id": 1131,
+    "level": 131,
+    "difficulty": 3,
+    "emojis": "🕸️ 🌐 💻",
+    "answer": "INTERNET",
+    "category": "TECHNOLOGY",
+    "hint": "The global digital network linking billions of devices across Earth.",
+    "funFact": "It began in 1969 as ARPANET, an experimental research network connecting just four American universities."
+  },
+  {
+    "id": 1132,
+    "level": 132,
+    "difficulty": 3,
+    "emojis": "🕊️ 🫒 🏳️",
+    "answer": "WORLD PEACE",
+    "category": "IDIOM",
+    "hint": "Global harmony free from armed conflict and war between nations.",
+    "funFact": "A white dove carrying an olive branch has symbolized harmony and truce since ancient Mediterranean times."
+  },
+  {
+    "id": 1133,
+    "level": 133,
+    "difficulty": 3,
+    "emojis": "👂 🎶 📉",
+    "answer": "TONE DEAF",
+    "category": "MUSIC",
+    "hint": "Struggling to tell musical pitches apart or stay cleanly on key.",
+    "funFact": "Congenital pitch blindness, called amusia, affects roughly four percent of the human population."
+  },
+  {
+    "id": 1134,
+    "level": 134,
+    "difficulty": 3,
+    "emojis": "🧊 💔 🥶",
+    "answer": "HEARTBREAK",
+    "category": "ROMANCE",
+    "hint": "Deep emotional ache felt after losing someone you deeply cared for.",
+    "funFact": "Broken heart syndrome is a real temporary cardiac condition triggered by sudden extreme emotional stress."
+  },
+  {
+    "id": 1135,
+    "level": 135,
+    "difficulty": 3,
+    "emojis": "🧠 💭 🔁",
+    "answer": "DEJA VU",
+    "category": "SCIENCE",
+    "hint": "An uncanny sensation that you have already lived through this exact moment.",
+    "funFact": "Neuroscientists suspect it stems from a tiny split-second hiccup between short-term perception and memory circuits."
+  },
+  {
+    "id": 1136,
+    "level": 136,
+    "difficulty": 3,
+    "emojis": "🌋 💎 🔥",
+    "answer": "DIAMOND",
+    "category": "OBJECT",
+    "hint": "The hardest natural gemstone on Earth, forged from carbon under extreme pressure.",
+    "funFact": "These gems form hundreds of kilometers underground over billions of years before volcanic magma carries them upward."
+  },
+  {
+    "id": 1137,
+    "level": 137,
+    "difficulty": 3,
+    "emojis": "🐍 🪜 🎲",
+    "answer": "BOARD GAME",
+    "category": "GAME",
+    "hint": "Tabletop entertainment played with dice, tokens, and strategy around a table.",
+    "funFact": "One of the oldest surviving tabletop games, Senet, was played in ancient Egypt over 5,000 years ago."
+  },
+  {
+    "id": 1138,
+    "level": 138,
+    "difficulty": 3,
+    "emojis": "🐺 🐑 🎭",
+    "answer": "IMPOSTOR",
+    "category": "IDIOM",
+    "hint": "A cunning deceiver pretending to be a harmless friend while hiding bad intent.",
+    "funFact": "The classic fable of a predator disguised in wool has warned against blind trust for over two millennia."
+  },
+  {
+    "id": 1139,
+    "level": 139,
+    "difficulty": 3,
+    "emojis": "💰 🏃 ⚖️",
+    "answer": "FUGITIVE",
+    "category": "HISTORY",
+    "hint": "Someone fleeing justice and evading law enforcement across borders.",
+    "funFact": "International police cooperation network INTERPOL was founded in 1923 to help track cross-border suspects."
+  },
+  {
+    "id": 1140,
+    "level": 140,
+    "difficulty": 3,
+    "emojis": "🧊 🔨 💬",
+    "answer": "ICEBREAKER",
+    "category": "IDIOM",
+    "hint": "A friendly opening question that eases awkward silence among strangers.",
+    "funFact": "Originally, the word named reinforced steel ships built to smash paths through frozen Arctic sea lanes."
+  },
+  {
+    "id": 1141,
+    "level": 141,
+    "difficulty": 3,
+    "emojis": "🌧️ ☁️ 🥈",
+    "answer": "SILVER LINING",
+    "category": "IDIOM",
+    "hint": "A bright hopeful upside hidden inside a tough or gloomy setback.",
+    "funFact": "Poet John Milton coined this enduring metaphor in 1634 while describing dark clouds rimmed by moonlight."
+  },
+  {
+    "id": 1142,
+    "level": 142,
+    "difficulty": 3,
+    "emojis": "🫘 🫗 🗣️",
+    "answer": "SPILL BEANS",
+    "category": "IDIOM",
+    "hint": "Accidentally revealing confidential information that was meant to stay hidden.",
+    "funFact": "One theory links the idiom to ancient Greek voting jars where colored beans were knocked over before the count."
+  },
+  {
+    "id": 1143,
+    "level": 143,
+    "difficulty": 3,
+    "emojis": "🕰️ 💸 🪽",
+    "answer": "TIME FLIES",
+    "category": "IDIOM",
+    "hint": "The feeling that hours race past effortlessly whenever you are having fun.",
+    "funFact": "The Roman poet Virgil penned the Latin original tempus fugit over 2,000 years ago."
+  },
+  {
+    "id": 1144,
+    "level": 144,
+    "difficulty": 3,
+    "emojis": "🦋 🌪️ 🌎",
+    "answer": "CHAOS",
+    "category": "SCIENCE",
+    "hint": "Tiny initial changes snowballing into massive unpredictable outcomes.",
+    "funFact": "Meteorologist Edward Lorenz inspired chaos theory in 1961 when a tiny rounding tweak completely altered his weather model."
+  },
+  {
+    "id": 1145,
+    "level": 145,
+    "difficulty": 3,
+    "emojis": "🏛️ ⚖️ 👁️",
+    "answer": "JUSTICE",
+    "category": "IDIOM",
+    "hint": "Fair and impartial judgment weighing truth without bias or favoritism.",
+    "funFact": "Statues representing fairness often wear a blindfold to symbolize objectivity regardless of wealth or status."
+  },
+  {
+    "id": 1146,
+    "level": 146,
+    "difficulty": 3,
+    "emojis": "🏮 🐉 🧨",
+    "answer": "RED ENVELOPE",
+    "category": "TRADITION",
+    "hint": "Lucky scarlet paper packets gifted with cash during spring festival celebrations.",
+    "funFact": "The scarlet color symbolizes good fortune and was traditionally believed to ward off negative spirits."
+  },
+  {
+    "id": 1147,
+    "level": 147,
+    "difficulty": 3,
+    "emojis": "🛕 🌅 🇮🇩",
+    "answer": "BOROBUDUR",
+    "category": "TRAVEL",
+    "hint": "The world's largest Buddhist stone temple standing majestically in Java.",
+    "funFact": "Built in the 9th century, it uses two million interlocking volcanic stone blocks fitted together without any mortar."
+  },
+  {
+    "id": 1148,
+    "level": 148,
+    "difficulty": 3,
+    "emojis": "🏝️ 🦎 🇮🇩",
+    "answer": "KOMODO",
+    "category": "ANIMAL",
+    "hint": "Earth's largest living monitor lizard native to Indonesian volcanic islands.",
+    "funFact": "These apex reptiles can sense scents from miles away using their forked tongues and specialized roof-of-mouth organs."
+  },
+  {
+    "id": 1149,
+    "level": 149,
+    "difficulty": 3,
+    "emojis": "🍋 🥤 💰",
+    "answer": "LEMONADE",
+    "category": "IDIOM",
+    "hint": "Turning sour setbacks and bitter challenges into something sweet and rewarding.",
+    "funFact": "The famous optimistic saying about making a sweet drink from sour citrus was popularized by writer Elbert Hubbard in 1915."
+  },
+  {
+    "id": 1150,
+    "level": 150,
+    "difficulty": 3,
+    "emojis": "🌟 🏆 👑",
+    "answer": "HALL OF FAME",
+    "category": "SPORTS",
+    "hint": "An elite shrine honoring the greatest legends in sports, music, or history.",
+    "funFact": "The first institution bearing this title opened in New York in 1900 to honor influential American historical figures."
+  }
+]
