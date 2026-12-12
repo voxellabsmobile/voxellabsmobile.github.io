@@ -1,29 +1,29 @@
 {
   "schemaVersion": 1,
-  "minAppVersionCode": 10,
+  "minAppVersionCode": 11,
   "languages": {
     "id": [
       {
         "id": "id_batch_01",
         "version": 1,
-        "url": "https://voxellabsmobile.github.io/what-emoji/id/batch_01.json"
+        "url": "https://voxellabsmobile.github.io/what-emoji/id/batch_01.dat"
       },
       {
         "id": "id_batch_02",
         "version": 1,
-        "url": "https://voxellabsmobile.github.io/what-emoji/id/batch_02.json"
+        "url": "https://voxellabsmobile.github.io/what-emoji/id/batch_02.dat"
       }
     ],
     "en": [
       {
         "id": "en_batch_01",
         "version": 1,
-        "url": "https://voxellabsmobile.github.io/what-emoji/en/batch_01.json"
+        "url": "https://voxellabsmobile.github.io/what-emoji/en/batch_01.dat"
       },
       {
         "id": "en_batch_02",
         "version": 1,
-        "url": "https://voxellabsmobile.github.io/what-emoji/en/batch_02.json"
+        "url": "https://voxellabsmobile.github.io/what-emoji/en/batch_02.dat"
       }
     ]
   }
